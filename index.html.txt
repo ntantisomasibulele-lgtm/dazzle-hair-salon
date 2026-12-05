@@ -1,0 +1,1887 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dazzle Hair Salon — Mthatha | Official Service Catalog &amp; Booking</title>
+  <meta name="description" content="Precision Styling, Luxury Installations, and Effortless Glamour at Dazzle Hair Salon in Mthatha, Eastern Cape. Browse our lookbook, price menu, and book via WhatsApp." />
+  <meta property="og:title" content="Dazzle Hair Salon — Mthatha" />
+  <meta property="og:description" content="Precision Styling • Luxury Installations • Effortless Glamour. Explore signature braids, wig installations, wig revamp care, and book your appointment in Mthatha." />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg-blush: #fcf5f5;
+      --surface-white: #ffffff;
+      --surface-blush-soft: #faf0f0;
+      --border-rosegold: #ebd2d2;
+      --border-rosegold-strong: #dfc0c0;
+      --gold: #c59b48;
+      --gold-dark: #9f782b;
+      --gold-light: #e2c57f;
+      --gold-gradient: linear-gradient(135deg, #d7b264 0%, #c59b48 52%, #a87f31 100%);
+      --gold-gradient-hover: linear-gradient(135deg, #dfbd73 0%, #cca24e 52%, #9d7529 100%);
+      --espresso: #2a1d1b;
+      --espresso-muted: #66504d;
+      --espresso-subtle: #826b68;
+      --shadow-soft: 0 10px 30px rgba(42, 29, 27, 0.045);
+      --shadow-gold: 0 8px 24px rgba(197, 155, 72, 0.18);
+      --radius-card: 18px;
+      --radius-inner: 12px;
+      --transition-fast: 180ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background-color: var(--bg-blush);
+      color: var(--espresso);
+      line-height: 1.55;
+      min-height: 100vh;
+      -webkit-font-smoothing: antialiased;
+      padding: 0 16px;
+    }
+
+    h1, h2, h3, .font-editorial {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      color: var(--espresso);
+      letter-spacing: -0.01em;
+      text-wrap: balance;
+    }
+
+    .tabular-nums {
+      font-variant-numeric: tabular-nums;
+    }
+
+    .page-shell {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 36px 0 48px;
+    }
+
+    /* Subtle Editorial Divider */
+    .section-divider {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      margin: 44px 0 32px;
+    }
+
+    .section-divider::before,
+    .section-divider::after {
+      content: "";
+      height: 1px;
+      flex: 1;
+      background: linear-gradient(90deg, transparent, var(--border-rosegold), transparent);
+    }
+
+    .section-divider-diamond {
+      width: 7px;
+      height: 7px;
+      border: 1px solid var(--gold);
+      transform: rotate(45deg);
+      flex-shrink: 0;
+    }
+
+    /* Hero Header */
+    .hero-header {
+      text-align: center;
+      padding: 8px 0 12px;
+    }
+
+    .logo-frame {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin-bottom: 22px;
+    }
+
+    .brand-logo {
+      width: 220px;
+      max-width: 100%;
+      height: auto;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+      border-radius: 50%;
+      box-shadow: var(--shadow-gold);
+      border: 2px solid rgba(197, 155, 72, 0.35);
+      background-color: var(--surface-white);
+      display: block;
+    }
+
+    .brand-emblem-fallback {
+      width: 220px;
+      height: 220px;
+      max-width: 100%;
+      border-radius: 50%;
+      background: radial-gradient(circle at 30% 25%, #ffffff 0%, #fcf3f3 65%, #f6e4e4 100%);
+      border: 1.5px solid var(--gold);
+      box-shadow: var(--shadow-gold), inset 0 0 0 6px var(--surface-white), inset 0 0 0 7px rgba(197, 155, 72, 0.35);
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .brand-emblem-fallback.is-visible {
+      display: flex;
+    }
+
+    .emblem-monogram {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 3rem;
+      font-weight: 600;
+      line-height: 1;
+      background: var(--gold-gradient);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      margin-bottom: 6px;
+    }
+
+    .emblem-wordmark {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.05rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--espresso);
+    }
+
+    .emblem-city {
+      font-size: 0.7rem;
+      font-weight: 600;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--gold-dark);
+      margin-top: 4px;
+    }
+
+    .hero-title {
+      font-size: clamp(2.15rem, 5vw, 2.85rem);
+      font-weight: 600;
+      line-height: 1.1;
+      margin-bottom: 10px;
+    }
+
+    .hero-tagline {
+      font-size: 0.96rem;
+      color: var(--espresso-muted);
+      font-weight: 500;
+      letter-spacing: 0.02em;
+      margin-bottom: 8px;
+    }
+
+    .hero-location {
+      font-size: 0.84rem;
+      color: var(--espresso-subtle);
+      margin-bottom: 24px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: 12px;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 44px;
+      padding: 11px 24px;
+      border-radius: 10px;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 0.9rem;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid transparent;
+      white-space: nowrap;
+      transition: transform var(--transition-fast), box-shadow var(--transition-fast), background var(--transition-fast), border-color var(--transition-fast), color var(--transition-fast);
+    }
+
+    .btn:focus-visible,
+    button:focus-visible,
+    a:focus-visible,
+    input:focus-visible,
+    select:focus-visible {
+      outline: 2px solid var(--gold-dark);
+      outline-offset: 2px;
+    }
+
+    .btn-gold {
+      background: var(--gold-gradient);
+      color: #ffffff;
+      box-shadow: 0 6px 18px rgba(197, 155, 72, 0.28);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .btn-gold:hover {
+      background: var(--gold-gradient-hover);
+      transform: translateY(-1px);
+      box-shadow: 0 8px 22px rgba(197, 155, 72, 0.36);
+    }
+
+    .btn-gold:active {
+      transform: translateY(0);
+    }
+
+    .btn-outline {
+      background-color: var(--surface-white);
+      color: var(--espresso);
+      border-color: var(--border-rosegold);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--gold);
+      background-color: #fffafa;
+      transform: translateY(-1px);
+    }
+
+    /* Section Headers */
+    .section-head {
+      text-align: center;
+      margin-bottom: 24px;
+    }
+
+    .section-kicker {
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--gold-dark);
+      margin-bottom: 4px;
+    }
+
+    .section-title {
+      font-size: clamp(1.75rem, 4vw, 2.2rem);
+      font-weight: 600;
+      line-height: 1.15;
+    }
+
+    .section-subtitle {
+      font-size: 0.9rem;
+      color: var(--espresso-muted);
+      margin-top: 6px;
+    }
+
+    /* Lookbook Grid */
+    .lookbook-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    @media (max-width: 600px) {
+      .lookbook-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .look-card {
+      background-color: var(--surface-white);
+      border: 1px solid var(--border-rosegold);
+      border-radius: var(--radius-card);
+      overflow: hidden;
+      box-shadow: var(--shadow-soft);
+      display: flex;
+      flex-direction: column;
+      transition: transform var(--transition-fast), box-shadow var(--transition-fast), border-color var(--transition-fast);
+    }
+
+    .look-card:hover {
+      transform: translateY(-2px);
+      border-color: var(--border-rosegold-strong);
+      box-shadow: 0 14px 34px rgba(42, 29, 27, 0.07);
+    }
+
+    .look-media {
+      position: relative;
+      aspect-ratio: 4 / 5;
+      background-color: var(--surface-blush-soft);
+      overflow: hidden;
+      border-bottom: 1px solid var(--border-rosegold);
+    }
+
+    .look-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: opacity 220ms ease, transform 320ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .look-card:hover .look-img {
+      transform: scale(1.02);
+    }
+
+    .look-img.is-hidden {
+      display: none;
+    }
+
+    .look-fallback {
+      position: absolute;
+      inset: 0;
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 24px 20px;
+      background:
+        radial-gradient(circle at 20% 20%, rgba(255, 255, 255, 0.88) 0%, transparent 55%),
+        linear-gradient(155deg, #fdf7f7 0%, #f8e8e8 55%, #f4dede 100%);
+    }
+
+    .look-fallback.is-visible {
+      display: flex;
+    }
+
+    .fallback-ring {
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      border: 1px solid rgba(197, 155, 72, 0.45);
+      background-color: rgba(255, 255, 255, 0.82);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--gold-dark);
+      margin-bottom: 14px;
+      box-shadow: 0 4px 12px rgba(197, 155, 72, 0.12);
+    }
+
+    .fallback-style {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.3rem;
+      font-weight: 600;
+      color: var(--espresso);
+      margin-bottom: 4px;
+    }
+
+    .fallback-angle {
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--gold-dark);
+      letter-spacing: 0.02em;
+    }
+
+    .fallback-hint {
+      font-size: 0.74rem;
+      color: var(--espresso-subtle);
+      margin-top: 4px;
+      word-break: break-word;
+    }
+
+    /* Front / Back View Toggle Pill */
+    .angle-toggle {
+      position: absolute;
+      bottom: 12px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 4;
+      display: inline-flex;
+      align-items: center;
+      background-color: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      border: 1px solid var(--border-rosegold);
+      border-radius: 999px;
+      padding: 3px;
+      box-shadow: 0 6px 16px rgba(42, 29, 27, 0.12);
+    }
+
+    .angle-btn {
+      border: none;
+      background: transparent;
+      color: var(--espresso-muted);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 6px 13px;
+      min-height: 32px;
+      border-radius: 999px;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background var(--transition-fast), color var(--transition-fast), box-shadow var(--transition-fast);
+    }
+
+    .angle-btn:hover {
+      color: var(--espresso);
+    }
+
+    .angle-btn.is-active {
+      background: var(--gold-gradient);
+      color: #ffffff;
+      box-shadow: 0 2px 8px rgba(197, 155, 72, 0.35);
+    }
+
+    .look-body {
+      padding: 18px 20px 20px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    .look-meta {
+      font-size: 0.76rem;
+      color: var(--espresso-subtle);
+      font-weight: 500;
+      margin-bottom: 4px;
+    }
+
+    .look-title {
+      font-size: 1.42rem;
+      font-weight: 600;
+      line-height: 1.2;
+      margin-bottom: 6px;
+    }
+
+    .look-desc {
+      font-size: 0.85rem;
+      color: var(--espresso-muted);
+      margin-bottom: 16px;
+      flex: 1;
+    }
+
+    .look-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-top: 14px;
+      border-top: 1px solid #f4e5e5;
+    }
+
+    .look-price {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--espresso);
+    }
+
+    .look-price span {
+      display: block;
+      font-size: 0.72rem;
+      font-weight: 500;
+      color: var(--espresso-subtle);
+    }
+
+    .btn-look-book {
+      min-height: 40px;
+      padding: 8px 16px;
+      font-size: 0.82rem;
+      border-radius: 8px;
+    }
+
+    /* Filter Tabs */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+      margin-bottom: 22px;
+    }
+
+    .filter-tab {
+      background-color: var(--surface-white);
+      color: var(--espresso-muted);
+      border: 1px solid var(--border-rosegold);
+      border-radius: 999px;
+      padding: 9px 16px;
+      min-height: 40px;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 0.83rem;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: all var(--transition-fast);
+    }
+
+    .filter-tab:hover {
+      border-color: var(--gold);
+      color: var(--espresso);
+    }
+
+    .filter-tab.is-active {
+      background: var(--gold-gradient);
+      color: #ffffff;
+      border-color: transparent;
+      box-shadow: 0 4px 12px rgba(197, 155, 72, 0.26);
+    }
+
+    /* Price Menu Card */
+    .menu-card {
+      background-color: var(--surface-white);
+      border: 1px solid var(--border-rosegold);
+      border-radius: var(--radius-card);
+      box-shadow: var(--shadow-soft);
+      overflow: hidden;
+    }
+
+    .menu-group {
+      padding: 20px 22px 8px;
+    }
+
+    .menu-group + .menu-group {
+      border-top: 1px solid var(--border-rosegold);
+    }
+
+    .menu-group.is-hidden {
+      display: none;
+    }
+
+    .menu-group-header {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 10px;
+    }
+
+    .menu-group-title {
+      font-size: 1.45rem;
+      font-weight: 600;
+      color: var(--espresso);
+    }
+
+    .menu-group-note {
+      font-size: 0.78rem;
+      color: var(--gold-dark);
+      font-weight: 600;
+    }
+
+    .service-list {
+      list-style: none;
+    }
+
+    .service-row {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 14px 12px;
+      margin: 0 -12px;
+      width: calc(100% + 24px);
+      background: transparent;
+      border: none;
+      border-top: 1px solid #f7ebeb;
+      border-radius: 10px;
+      text-align: left;
+      cursor: pointer;
+      font-family: inherit;
+      color: inherit;
+      transition: background-color var(--transition-fast);
+    }
+
+    .service-row:first-child {
+      border-top: none;
+    }
+
+    .service-row:hover {
+      background-color: #fdf6f6;
+    }
+
+    .service-info {
+      min-width: 0;
+      flex: 1;
+    }
+
+    .service-name {
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--espresso);
+      margin-bottom: 2px;
+    }
+
+    .service-sub {
+      font-size: 0.8rem;
+      color: var(--espresso-subtle);
+    }
+
+    .service-right {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-shrink: 0;
+    }
+
+    .service-price {
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--espresso);
+      white-space: nowrap;
+    }
+
+    .service-book-cue {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--gold-dark);
+      padding: 6px 12px;
+      border-radius: 8px;
+      border: 1px solid rgba(197, 155, 72, 0.4);
+      background-color: #fffcf6;
+      white-space: nowrap;
+      transition: background var(--transition-fast), color var(--transition-fast), border-color var(--transition-fast);
+    }
+
+    .service-row:hover .service-book-cue {
+      background: var(--gold-gradient);
+      color: #ffffff;
+      border-color: transparent;
+    }
+
+    @media (max-width: 480px) {
+      .menu-group {
+        padding: 18px 16px 6px;
+      }
+
+      .service-row {
+        padding: 13px 10px;
+        margin: 0 -10px;
+        width: calc(100% + 20px);
+        gap: 10px;
+      }
+
+      .service-book-cue {
+        padding: 5px 10px;
+        font-size: 0.75rem;
+      }
+    }
+
+    /* Studio Info & Policies */
+    .studio-card {
+      background-color: var(--surface-white);
+      border: 1px solid var(--border-rosegold);
+      border-radius: var(--radius-card);
+      box-shadow: var(--shadow-soft);
+      padding: 26px 24px;
+    }
+
+    .studio-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+      padding-bottom: 22px;
+      border-bottom: 1px solid #f4e5e5;
+    }
+
+    @media (max-width: 600px) {
+      .studio-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+      }
+    }
+
+    .studio-item-label {
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--gold-dark);
+      margin-bottom: 4px;
+    }
+
+    .studio-item-value {
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--espresso);
+    }
+
+    .studio-item-value a {
+      color: var(--espresso);
+      text-decoration: none;
+      border-bottom: 1px solid rgba(197, 155, 72, 0.5);
+      transition: color var(--transition-fast), border-color var(--transition-fast);
+    }
+
+    .studio-item-value a:hover {
+      color: var(--gold-dark);
+      border-color: var(--gold-dark);
+    }
+
+    .studio-item-sub {
+      font-size: 0.82rem;
+      color: var(--espresso-muted);
+      margin-top: 2px;
+    }
+
+    .etiquette-box {
+      padding-top: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .etiquette-title {
+      font-size: 1.25rem;
+      font-weight: 600;
+      color: var(--espresso);
+    }
+
+    .etiquette-text {
+      font-size: 0.88rem;
+      color: var(--espresso-muted);
+      line-height: 1.6;
+    }
+
+    .studio-cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 6px;
+    }
+
+    /* Footer */
+    .site-footer {
+      margin-top: 40px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border-rosegold);
+      text-align: center;
+      font-size: 0.8rem;
+      color: var(--espresso-subtle);
+      letter-spacing: 0.02em;
+    }
+
+    /* Booking Modal / Drawer */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      background-color: rgba(42, 29, 27, 0.48);
+      backdrop-filter: blur(4px);
+      -webkit-backdrop-filter: blur(4px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 200ms ease;
+    }
+
+    .modal-backdrop.is-open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .modal-panel {
+      width: 100%;
+      max-width: 500px;
+      max-height: 92vh;
+      overflow-y: auto;
+      background-color: var(--surface-white);
+      border: 1px solid var(--border-rosegold);
+      border-radius: 20px;
+      box-shadow: 0 24px 60px rgba(42, 29, 27, 0.22);
+      padding: 26px 24px 24px;
+      transform: translateY(14px) scale(0.99);
+      transition: transform 220ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .modal-backdrop.is-open .modal-panel {
+      transform: translateY(0) scale(1);
+    }
+
+    @media (max-width: 540px) {
+      .modal-backdrop {
+        align-items: flex-end;
+        padding: 0;
+      }
+
+      .modal-panel {
+        max-width: 100%;
+        border-radius: 22px 22px 0 0;
+        padding: 24px 18px 26px;
+      }
+    }
+
+    .modal-header {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 18px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid #f4e5e5;
+    }
+
+    .modal-kicker {
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--gold-dark);
+      margin-bottom: 2px;
+    }
+
+    .modal-title {
+      font-size: 1.65rem;
+      font-weight: 600;
+      line-height: 1.15;
+    }
+
+    .modal-close {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      border: 1px solid var(--border-rosegold);
+      background-color: var(--bg-blush);
+      color: var(--espresso);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      flex-shrink: 0;
+      transition: background var(--transition-fast), border-color var(--transition-fast);
+    }
+
+    .modal-close:hover {
+      background-color: #f6e7e7;
+      border-color: var(--gold);
+    }
+
+    .booking-form {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .form-field {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .form-row-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+
+    @media (max-width: 440px) {
+      .form-row-2 {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .form-label {
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--espresso);
+    }
+
+    .form-control {
+      width: 100%;
+      min-height: 44px;
+      padding: 10px 13px;
+      border-radius: 10px;
+      border: 1px solid var(--border-rosegold);
+      background-color: #fffdfd;
+      color: var(--espresso);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 0.9rem;
+      transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+    }
+
+    .form-control:hover {
+      border-color: var(--border-rosegold-strong);
+    }
+
+    .form-control:focus {
+      border-color: var(--gold);
+      box-shadow: 0 0 0 3px rgba(197, 155, 72, 0.16);
+      outline: none;
+    }
+
+    .option-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .option-chip {
+      border: 1px solid var(--border-rosegold);
+      background-color: var(--surface-white);
+      color: var(--espresso-muted);
+      border-radius: 9px;
+      padding: 8px 13px;
+      min-height: 38px;
+      font-family: inherit;
+      font-size: 0.81rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all var(--transition-fast);
+    }
+
+    .option-chip:hover {
+      border-color: var(--gold);
+      color: var(--espresso);
+    }
+
+    .option-chip.is-selected {
+      background-color: #fdf6e9;
+      border-color: var(--gold);
+      color: var(--espresso);
+      box-shadow: inset 0 0 0 1px var(--gold);
+    }
+
+    .booking-summary {
+      background-color: var(--bg-blush);
+      border: 1px solid var(--border-rosegold);
+      border-radius: var(--radius-inner);
+      padding: 13px 15px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .summary-label {
+      font-size: 0.78rem;
+      color: var(--espresso-muted);
+    }
+
+    .summary-value {
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--espresso);
+    }
+
+    .form-error {
+      display: none;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: #9e2a2b;
+      background-color: #fdf1f1;
+      border: 1px solid #f2cccc;
+      border-radius: 9px;
+      padding: 10px 12px;
+    }
+
+    .form-error.is-visible {
+      display: block;
+    }
+
+    .btn-submit-whatsapp {
+      width: 100%;
+      min-height: 48px;
+      font-size: 0.94rem;
+    }
+
+    .modal-note {
+      text-align: center;
+      font-size: 0.77rem;
+      color: var(--espresso-subtle);
+      margin-top: 2px;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page-shell">
+    <!-- Hero Header -->
+    <header class="hero-header">
+      <div class="logo-frame">
+        <img
+          src="./logo.png"
+          alt="Dazzle Hair Salon"
+          class="brand-logo"
+          id="brandLogoImg"
+          onerror="handleLogoError(this)"
+        />
+        <div class="brand-emblem-fallback" id="brandEmblemFallback" aria-label="Dazzle Hair Salon Emblem">
+          <div class="emblem-monogram">D</div>
+          <div class="emblem-wordmark">Dazzle Hair Salon</div>
+          <div class="emblem-city">Mthatha</div>
+        </div>
+      </div>
+
+      <h1 class="hero-title">Dazzle Hair Salon</h1>
+      <p class="hero-tagline">Precision Styling &bull; Luxury Installations &bull; Effortless Glamour</p>
+      <p class="hero-location">Mthatha, Eastern Cape &middot; Direct Appointments: 084 476 6855</p>
+
+      <div class="hero-actions">
+        <button type="button" class="btn btn-gold" onclick="openBookingModal()">
+          Book an Appointment
+        </button>
+        <a href="https://wa.me/27844766855?text=Hello%20Dazzle%20Hair%20Salon%2C%20I%20would%20like%20to%20enquire%20about%20an%20appointment." target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+          WhatsApp Salon
+        </a>
+        <a href="tel:+27844766855" class="btn btn-outline">
+          Call 084 476 6855
+        </a>
+      </div>
+    </header>
+
+    <div class="section-divider" aria-hidden="true">
+      <span class="section-divider-diamond"></span>
+    </div>
+
+    <!-- Two-Way Front & Back Photo Lookbook -->
+    <main>
+      <section aria-labelledby="lookbook-heading">
+        <div class="section-head">
+          <p class="section-kicker">Signature Gallery</p>
+          <h2 class="section-title" id="lookbook-heading">Style Lookbook &amp; Angles</h2>
+          <p class="section-subtitle">Switch between Front View and Back View on every look to inspect hairline detail and back finish.</p>
+        </div>
+
+        <div class="lookbook-grid" id="lookbookGrid">
+          <!-- Card 1: Signature Braids -->
+          <article class="look-card" data-look-id="braids" data-front-src="./braids-front.jpg" data-back-src="./braids-back.jpg" data-active-angle="front">
+            <div class="look-media">
+              <img
+                src="./braids-front.jpg"
+                alt="Signature Braids — Front View"
+                class="look-img"
+                data-role="look-img"
+                onerror="handleLookImageError(this)"
+              />
+              <div class="look-fallback" data-role="look-fallback">
+                <div class="fallback-ring" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 3c2.8 0 5 2.2 5 5 0 2.2-1.4 4-3.2 4.7.8 1.9 2.2 4.6 2.2 8.3H8c0-3.7 1.4-6.4 2.2-8.3C8.4 12 7 10.2 7 8c0-2.8 2.2-5 5-5z"/>
+                  </svg>
+                </div>
+                <div class="fallback-style">Signature Braids</div>
+                <div class="fallback-angle" data-role="fallback-label">Front View &mdash; Upload braids-front.jpg</div>
+                <div class="fallback-hint">Add image to repository root to display automatically</div>
+              </div>
+
+              <div class="angle-toggle" role="group" aria-label="Angle selector for Signature Braids">
+                <button type="button" class="angle-btn is-active" data-angle="front" onclick="switchLookAngle(this, 'front')">Front View</button>
+                <button type="button" class="angle-btn" data-angle="back" onclick="switchLookAngle(this, 'back')">Back View</button>
+              </div>
+            </div>
+
+            <div class="look-body">
+              <div class="look-meta">Braiding Studio &middot; Knotless, Boho &amp; Fulani</div>
+              <h3 class="look-title">Signature Braids</h3>
+              <p class="look-desc">Tension-free parting, seamless knotless roots, and crisp dipped or curly finishes built for lasting comfort.</p>
+              <div class="look-footer">
+                <div class="look-price tabular-nums">
+                  <span>Starting price</span>
+                  From R350
+                </div>
+                <button type="button" class="btn btn-gold btn-look-book" onclick="openBookingModal('Knotless Box Braids — Medium/Long')">
+                  Book This Look
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2: Lace & Wig Installations -->
+          <article class="look-card" data-look-id="install" data-front-src="./install-front.jpg" data-back-src="./install-back.jpg" data-active-angle="front">
+            <div class="look-media">
+              <img
+                src="./install-front.jpg"
+                alt="Lace & Wig Installations — Front View"
+                class="look-img"
+                data-role="look-img"
+                onerror="handleLookImageError(this)"
+              />
+              <div class="look-fallback" data-role="look-fallback">
+                <div class="fallback-ring" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 2l2.4 5.2L20 8l-4 4 1 5.6L12 15l-5 2.6 1-5.6-4-4 5.6-.8L12 2z"/>
+                  </svg>
+                </div>
+                <div class="fallback-style">Lace &amp; Wig Installations</div>
+                <div class="fallback-angle" data-role="fallback-label">Front View &mdash; Upload install-front.jpg</div>
+                <div class="fallback-hint">Add image to repository root to display automatically</div>
+              </div>
+
+              <div class="angle-toggle" role="group" aria-label="Angle selector for Lace & Wig Installations">
+                <button type="button" class="angle-btn is-active" data-angle="front" onclick="switchLookAngle(this, 'front')">Front View</button>
+                <button type="button" class="angle-btn" data-angle="back" onclick="switchLookAngle(this, 'back')">Back View</button>
+              </div>
+            </div>
+
+            <div class="look-body">
+              <div class="look-meta">Lace Melt &middot; Closure &amp; Frontal</div>
+              <h3 class="look-title">Lace &amp; Wig Installations</h3>
+              <p class="look-desc">Flat cornrow foundation, seamless hairline melting, and custom baby-hair or sleek silk-press styling.</p>
+              <div class="look-footer">
+                <div class="look-price tabular-nums">
+                  <span>Starting price</span>
+                  From R120
+                </div>
+                <button type="button" class="btn btn-gold btn-look-book" onclick="openBookingModal('Frontal Installation & Melting')">
+                  Book This Look
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 3: Wig Revamp, Wash & Styling -->
+          <article class="look-card" data-look-id="revamp" data-front-src="./revamp-front.jpg" data-back-src="./revamp-back.jpg" data-active-angle="front">
+            <div class="look-media">
+              <img
+                src="./revamp-front.jpg"
+                alt="Wig Revamp, Wash & Styling — Front View"
+                class="look-img"
+                data-role="look-img"
+                onerror="handleLookImageError(this)"
+              />
+              <div class="look-fallback" data-role="look-fallback">
+                <div class="fallback-ring" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 14c4-6 12-6 16 0"/>
+                    <path d="M6 17c3.5-4 8.5-4 12 0"/>
+                    <path d="M12 5v4"/>
+                  </svg>
+                </div>
+                <div class="fallback-style">Wig Revamp, Wash &amp; Styling</div>
+                <div class="fallback-angle" data-role="fallback-label">Front View &mdash; Upload revamp-front.jpg</div>
+                <div class="fallback-hint">Add image to repository root to display automatically</div>
+              </div>
+
+              <div class="angle-toggle" role="group" aria-label="Angle selector for Wig Revamp, Wash & Styling">
+                <button type="button" class="angle-btn is-active" data-angle="front" onclick="switchLookAngle(this, 'front')">Front View</button>
+                <button type="button" class="angle-btn" data-angle="back" onclick="switchLookAngle(this, 'back')">Back View</button>
+              </div>
+            </div>
+
+            <div class="look-body">
+              <div class="look-meta">Unit Restoration &middot; Deep Conditioning</div>
+              <h3 class="look-title">Wig Revamp, Wash &amp; Styling</h3>
+              <p class="look-desc">Clarifying cleanse, nourishing hydration mask, knot bleaching, and bouncy curls or bone-straight finish.</p>
+              <div class="look-footer">
+                <div class="look-price tabular-nums">
+                  <span>Starting price</span>
+                  From R180
+                </div>
+                <button type="button" class="btn btn-gold btn-look-book" onclick="openBookingModal('Wig Wash, Deep Treatment & Restyle')">
+                  Book This Look
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 4: Natural Hair Care & Silk Press -->
+          <article class="look-card" data-look-id="natural" data-front-src="./natural-front.jpg" data-back-src="./natural-back.jpg" data-active-angle="front">
+            <div class="look-media">
+              <img
+                src="./natural-front.jpg"
+                alt="Natural Hair Care & Silk Press — Front View"
+                class="look-img"
+                data-role="look-img"
+                onerror="handleLookImageError(this)"
+              />
+              <div class="look-fallback" data-role="look-fallback">
+                <div class="fallback-ring" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 21c4.5-3.2 7-7 7-11a7 7 0 1 0-14 0c0 4 2.5 7.8 7 11z"/>
+                    <circle cx="12" cy="10" r="2.2"/>
+                  </svg>
+                </div>
+                <div class="fallback-style">Natural Hair Care &amp; Silk Press</div>
+                <div class="fallback-angle" data-role="fallback-label">Front View &mdash; Upload natural-front.jpg</div>
+                <div class="fallback-hint">Add image to repository root to display automatically</div>
+              </div>
+
+              <div class="angle-toggle" role="group" aria-label="Angle selector for Natural Hair Care & Silk Press">
+                <button type="button" class="angle-btn is-active" data-angle="front" onclick="switchLookAngle(this, 'front')">Front View</button>
+                <button type="button" class="angle-btn" data-angle="back" onclick="switchLookAngle(this, 'back')">Back View</button>
+              </div>
+            </div>
+
+            <div class="look-body">
+              <div class="look-meta">Scalp &amp; Strand Health &middot; Heat Protect</div>
+              <h3 class="look-title">Natural Hair Care &amp; Silk Press</h3>
+              <p class="look-desc">Moisture-rich afro wash, steaming treatment, blow-dry prep, and glossy movement without heat damage.</p>
+              <div class="look-footer">
+                <div class="look-price tabular-nums">
+                  <span>Starting price</span>
+                  From R150
+                </div>
+                <button type="button" class="btn btn-gold btn-look-book" onclick="openBookingModal('Afro Wash, Blow-Dry & Treatment')">
+                  Book This Look
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <div class="section-divider" aria-hidden="true">
+        <span class="section-divider-diamond"></span>
+      </div>
+
+      <!-- Full Mthatha Salon Price Menu -->
+      <section aria-labelledby="menu-heading" id="priceMenuSection">
+        <div class="section-head">
+          <p class="section-kicker">Official Service Menu</p>
+          <h2 class="section-title" id="menu-heading">Mthatha Salon Price Guide</h2>
+          <p class="section-subtitle">Select a category or tap any service below to reserve your appointment slot.</p>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="Filter salon services by category">
+          <button type="button" class="filter-tab is-active" role="tab" aria-selected="true" onclick="filterServices('all', this)">All Services</button>
+          <button type="button" class="filter-tab" role="tab" aria-selected="false" onclick="filterServices('braids', this)">Braids</button>
+          <button type="button" class="filter-tab" role="tab" aria-selected="false" onclick="filterServices('installations', this)">Installations</button>
+          <button type="button" class="filter-tab" role="tab" aria-selected="false" onclick="filterServices('wig-care', this)">Wig Care &amp; Wash</button>
+          <button type="button" class="filter-tab" role="tab" aria-selected="false" onclick="filterServices('beauty', this)">Beauty &amp; Add-Ons</button>
+        </div>
+
+        <div class="menu-card">
+          <!-- Category: Braids -->
+          <div class="menu-group" data-category="braids">
+            <div class="menu-group-header">
+              <h3 class="menu-group-title">Braids</h3>
+              <span class="menu-group-note">Neat parting &middot; Lightweight finish</span>
+            </div>
+            <ul class="service-list">
+              <li>
+                <button type="button" class="service-row" onclick="openBookingModal('Straight Back / Cornrows')">
+                  <div class="service-info">
+                    <div class="service-name">Straight Back / Cornrows</div>
+                    <div class="service-sub">Clean stitch or classic feed-in cornrows</div>
+                  </div>
+                  <div class="service-right">
+                    <span class="service-price tabular-nums">From R200</span>
+                    <span class="service-book-cue">Book</span>
+                  </div>
+                </button>
+              </li>
+              <li>
+                <button type="button" class="service-row" onclick="openBookingModal('Knotless Box Braids — Medium/Long')">
+                  <div class="service-info">
+                    <div class="service-name">Knotless Box Braids — Medium/Long</div>
+                    <div class="service-sub">Natural-looking flat roots with feathered ends</div>
+                  </div>
+                  <div class="service-right">
+                    <span class="service-price tabular-nums">From R350</span>
+                    <span class="service-book-cue">Book</span>
+                  </div>
+                </button>
+              </li>
+              <li>
+                <button type="button" class="service-row" onclick="openBookingModal('Goddess / Boho Braids')">
+                  <div class="service-info">
+                    <div class="service-name">Goddess / Boho Braids</div>
+                    <div class="service-sub">Soft cascading curls blended throughout</div>
+                  </div>
+                  <div class="service-right">
+                    <span class="service-price tabular-nums">From R450</span>
+                    <span class="service-book-cue">Book</span>
+                  </div>
+                </button>
+              </li>
+              <li>
+                <button type="button" class="service-row" onclick="openBookingModal('Tribal / Fulani Braids')">
+                  <div class="service-info">
+                    <div class="service-name">Tribal / Fulani Braids</div>
+                    <div class="service-sub">Custom crown cornrow pattern with box-braid back</div>
+                  </div>
+                  <div class="service-right">
+                    <span class="service-price tabular-nums">From R380</span>
+                    <span class="service-book-cue">Book</span>
+                  </div>
+                </button>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Category: Installations -->
+          <div class="menu-group" data-category="installations">
+            <div class="menu-group-header">
+              <h3 class="menu-group-title">Installations</h3>
+              <span class="menu-group-note">Seamless melt &middot; Secure fit</span>
+            </div>
+            <ul class="service-list">
+              <li>
+                <button type="button" class="service-row" onclick="openBookingModal('Basic Wig Installation')">
+                  <div class="service-info">
+                    <div class="service-name">Basic Wig Installation</div>
+                    <div class="service-sub">Braid-down base, cap placement &amp; sleek lay</div>
+                  </div>
+                  <div class="service-right">
+                    <span class="service-price tabular-nums">From R120</span>
+                    <span class="service-book-cue">Book</span>
+                  </div>
+                </button>
+              </li>
+              <li>
+                <button type="button" class="service-row" onclick="openBookingModal('Frontal Installation & Melting')">
+                  <div class="service-info">
+                    <div class="service-name">Frontal Installation &amp; Melting</div>
+                    <div class="service-sub">Lace tinting, elastic band melt &amp; natural hairline</div>
+                  </div>
+                  <div class="service-right">
+                    <span class="service-price tabular-nums">From R250</span>
+                    <span class="service-book-cue">Book</span>
+                  </div>
+                </button>
+              </li>
+              <li>
+                <button type="button" class="service-row" onclick="openBookingModal('Installation + Silk Styling / Curls')">
+                  <div class="service-info">
+                    <div class="service-name">Installation + Silk Styling / Curls</div>
+                    <div class="service-sub">Full install paired with wand curls, layers, or bone-straight press</div>
+                  </div>
+                  <div class="service-right">
+                    <span class="service-price tabular-nums">From R350</span>
+                    <span class="service-book-cue">Book</span>
+                  </div>
+                </button>
+              </li>
+              <li>
+                <button type="button" class="service-row" onclick="openBookingModal('Wig Lines / Cornrow Base')">
+                  <div class="service-info">
+                    <div class="service-name">Wig Lines / Cornrow Base</div>
+                    <div class="service-sub">Flat, tension-balanced foundation lines for wigs</div>
+                  </div>
+                  <div class="service-right">
+                    <span class="service-price tabular-nums">R80</span>
+                    <span class="service-book-cue">Book</span>
+                  </div>
+                </button>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Category: Wig Care & Natural Hair -->
+          <div class="menu-group" data-category="wig-care">
+            <div class="menu-group-header">
+              <h3 class="menu-group-title">Wig Care &amp; Natural Hair</h3>
+              <span class="menu-group-note">Restoration &amp; healthy prep</span>
+            </div>
+            <ul class="service-list">
+              <li>
+                <button type="button" class="service-row" onclick="openBookingModal('Wig Wash, Deep Treatment & Restyle')">
+                  <div class="service-info">
+                    <div class="service-name">Wig Wash, Deep Treatment &amp; Restyle</div>
+                    <div class="service-sub">Detox cleanse, moisture mask, and fresh curl or silk finish</div>
+                  </div>
+                  <div class="service-right">
+                    <span class="service-price tabular-nums">R200</span>
+                    <span class="service-book-cue">Book</span>
+                  </div>
+                </button>
+              </li>
+              <li>
+                <button type="button" class="service-row" onclick="openBookingModal('Lace Customization / Bleaching Knots')">
+                  <div class="service-info">
+                    <div class="service-name">Lace Customization / Bleaching Knots</div>
+                    <div class="service-sub">Pre-plucked hairline refinement &amp; scalp-toned knots</div>
+                  </div>
+                  <div class="service-right">
+                    <span class="service-price tabular-nums">R150</span>
+                    <span class="service-book-cue">Book</span>
+                  </div>
+                </button>
+              </li>
+              <li>
+                <button type="button" class="service-row" onclick="openBookingModal('Afro Wash, Blow-Dry & Treatment')">
+                  <div class="service-info">
+                    <div class="service-name">Afro Wash, Blow-Dry &amp; Treatment</div>
+                    <div class="service-sub">Scalp massage cleanse, deep condition &amp; stretched blow-dry</div>
+                  </div>
+                  <div class="service-right">
+                    <span class="service-price tabular-nums">R120</span>
+                    <span class="service-book-cue">Book</span>
+                  </div>
+                </button>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Category: Beauty & Add-Ons -->
+          <div class="menu-group" data-category="beauty">
+            <div class="menu-group-header">
+              <h3 class="menu-group-title">Beauty &amp; Add-Ons</h3>
+              <span class="menu-group-note">Complete finishing touches</span>
+            </div>
+            <ul class="service-list">
+              <li>
+                <button type="button" class="service-row" onclick="openBookingModal('Soft Glam Makeup')">
+                  <div class="service-info">
+                    <div class="service-name">Soft Glam Makeup</div>
+                    <div class="service-sub">Luminous skin finish, sculpted brows &amp; soft-blend eyes</div>
+                  </div>
+                  <div class="service-right">
+                    <span class="service-price tabular-nums">R350</span>
+                    <span class="service-book-cue">Book</span>
+                  </div>
+                </button>
+              </li>
+              <li>
+                <button type="button" class="service-row" onclick="openBookingModal('Gel Nails Overlay')">
+                  <div class="service-info">
+                    <div class="service-name">Gel Nails Overlay</div>
+                    <div class="service-sub">Structured builder or classic gel polish overlay</div>
+                  </div>
+                  <div class="service-right">
+                    <span class="service-price tabular-nums">R200</span>
+                    <span class="service-book-cue">Book</span>
+                  </div>
+                </button>
+              </li>
+              <li>
+                <button type="button" class="service-row" onclick="openBookingModal('Cluster Lashes')">
+                  <div class="service-info">
+                    <div class="service-name">Cluster Lashes</div>
+                    <div class="service-sub">Lightweight wispy or full-volume individual clusters</div>
+                  </div>
+                  <div class="service-right">
+                    <span class="service-price tabular-nums">R100</span>
+                    <span class="service-book-cue">Book</span>
+                  </div>
+                </button>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <div class="section-divider" aria-hidden="true">
+        <span class="section-divider-diamond"></span>
+      </div>
+
+      <!-- Studio Information & Policies -->
+      <section aria-labelledby="studio-info-heading">
+        <div class="section-head">
+          <p class="section-kicker">Visit &amp; Etiquette</p>
+          <h2 class="section-title" id="studio-info-heading">Studio Information &amp; Policies</h2>
+        </div>
+
+        <div class="studio-card">
+          <div class="studio-grid">
+            <div>
+              <div class="studio-item-label">Location</div>
+              <div class="studio-item-value">Mthatha, Eastern Cape</div>
+              <div class="studio-item-sub">Exact studio directions shared upon booking confirmation</div>
+            </div>
+            <div>
+              <div class="studio-item-label">WhatsApp &amp; Calls</div>
+              <div class="studio-item-value">
+                <a href="tel:+27844766855">084 476 6855</a>
+              </div>
+              <div class="studio-item-sub">
+                <a href="https://wa.me/27844766855" target="_blank" rel="noopener noreferrer">Chat directly on WhatsApp</a>
+              </div>
+            </div>
+            <div>
+              <div class="studio-item-label">Trading Hours</div>
+              <div class="studio-item-value tabular-nums">Mon &ndash; Sat: 08:30 &ndash; 18:00</div>
+              <div class="studio-item-sub">Sun: By Appointment</div>
+            </div>
+          </div>
+
+          <div class="etiquette-box">
+            <h3 class="etiquette-title">Booking Etiquette</h3>
+            <p class="etiquette-text">
+              Please arrive with clean, detangled hair (or add a Wash &amp; Blow to your booking). A 15-minute grace period applies to all appointments so every client receives unhurried, dedicated chair time.
+            </p>
+            <div class="studio-cta-row">
+              <button type="button" class="btn btn-gold" onclick="openBookingModal()">
+                Reserve Your Chair
+              </button>
+              <a href="https://wa.me/27844766855?text=Hello%20Dazzle%20Hair%20Salon%2C%20I%20have%20a%20question%20before%20booking." target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+                Message on WhatsApp
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Mandatory Footer Attribution -->
+    <footer class="site-footer">
+      Designed by Capstech Studio 065 616 7588
+    </footer>
+  </div>
+
+  <!-- Luxury Appointment Booking Modal -->
+  <div
+    class="modal-backdrop"
+    id="bookingModal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modalTitle"
+    aria-hidden="true"
+  >
+    <div class="modal-panel" onclick="event.stopPropagation()">
+      <div class="modal-header">
+        <div>
+          <p class="modal-kicker">Dazzle Hair Salon &middot; Mthatha</p>
+          <h2 class="modal-title" id="modalTitle">Book Your Appointment</h2>
+        </div>
+        <button type="button" class="modal-close" aria-label="Close booking dialog" onclick="closeBookingModal()">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <form class="booking-form" id="bookingForm" onsubmit="submitWhatsAppBooking(event)" novalidate>
+        <div class="form-field">
+          <label for="bookingService" class="form-label">Service / Style</label>
+          <select id="bookingService" class="form-control" required onchange="updateBookingSummary()">
+            <optgroup label="Braids">
+              <option value="Straight Back / Cornrows" data-price="From R200">Straight Back / Cornrows — From R200</option>
+              <option value="Knotless Box Braids — Medium/Long" data-price="From R350">Knotless Box Braids — Medium/Long — From R350</option>
+              <option value="Goddess / Boho Braids" data-price="From R450">Goddess / Boho Braids — From R450</option>
+              <option value="Tribal / Fulani Braids" data-price="From R380">Tribal / Fulani Braids — From R380</option>
+            </optgroup>
+            <optgroup label="Installations">
+              <option value="Basic Wig Installation" data-price="From R120">Basic Wig Installation — From R120</option>
+              <option value="Frontal Installation & Melting" data-price="From R250">Frontal Installation &amp; Melting — From R250</option>
+              <option value="Installation + Silk Styling / Curls" data-price="From R350">Installation + Silk Styling / Curls — From R350</option>
+              <option value="Wig Lines / Cornrow Base" data-price="R80">Wig Lines / Cornrow Base — R80</option>
+            </optgroup>
+            <optgroup label="Wig Care & Natural Hair">
+              <option value="Wig Wash, Deep Treatment & Restyle" data-price="R200">Wig Wash, Deep Treatment &amp; Restyle — R200</option>
+              <option value="Lace Customization / Bleaching Knots" data-price="R150">Lace Customization / Bleaching Knots — R150</option>
+              <option value="Afro Wash, Blow-Dry & Treatment" data-price="R120">Afro Wash, Blow-Dry &amp; Treatment — R120</option>
+            </optgroup>
+            <optgroup label="Beauty & Add-Ons">
+              <option value="Soft Glam Makeup" data-price="R350">Soft Glam Makeup — R350</option>
+              <option value="Gel Nails Overlay" data-price="R200">Gel Nails Overlay — R200</option>
+              <option value="Cluster Lashes" data-price="R100">Cluster Lashes — R100</option>
+            </optgroup>
+          </select>
+        </div>
+
+        <div class="form-field">
+          <span class="form-label">Hair Length / Add-On Option</span>
+          <div class="option-grid" id="optionGrid" role="radiogroup" aria-label="Hair length or add-on option">
+            <button type="button" class="option-chip is-selected" data-option="Standard" onclick="selectOptionChip(this)">Standard</button>
+            <button type="button" class="option-chip" data-option="Waist Length" onclick="selectOptionChip(this)">Waist Length</button>
+            <button type="button" class="option-chip" data-option="Include Wash & Blow" onclick="selectOptionChip(this)">Include Wash &amp; Blow</button>
+            <button type="button" class="option-chip" data-option="Waist Length + Wash & Blow" onclick="selectOptionChip(this)">Waist Length + Wash &amp; Blow</button>
+          </div>
+        </div>
+
+        <div class="form-row-2">
+          <div class="form-field">
+            <label for="bookingDate" class="form-label">Preferred Date</label>
+            <input type="date" id="bookingDate" class="form-control" required />
+          </div>
+          <div class="form-field">
+            <label for="bookingTime" class="form-label">Preferred Time</label>
+            <select id="bookingTime" class="form-control" required>
+              <option value="08:30">08:30</option>
+              <option value="09:30">09:30</option>
+              <option value="10:30" selected>10:30</option>
+              <option value="11:30">11:30</option>
+              <option value="12:30">12:30</option>
+              <option value="13:30">13:30</option>
+              <option value="14:30">14:30</option>
+              <option value="15:30">15:30</option>
+              <option value="16:30">16:30</option>
+              <option value="17:00">17:00</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-field">
+          <label for="clientName" class="form-label">Your Name</label>
+          <input
+            type="text"
+            id="clientName"
+            class="form-control"
+            placeholder="e.g. Sibongile M."
+            autocomplete="name"
+            required
+          />
+        </div>
+
+        <div class="booking-summary">
+          <div>
+            <div class="summary-label">Selected Service</div>
+            <div class="summary-value" id="summaryServiceText">Knotless Box Braids — Medium/Long</div>
+          </div>
+          <div style="text-align: right;">
+            <div class="summary-label">Guide Price</div>
+            <div class="summary-value tabular-nums" id="summaryPriceText">From R350</div>
+          </div>
+        </div>
+
+        <div class="form-error" id="formError" role="alert"></div>
+
+        <button type="submit" class="btn btn-gold btn-submit-whatsapp">
+          Confirm Booking via WhatsApp
+        </button>
+
+        <p class="modal-note">
+          Opens WhatsApp directly to Dazzle Hair Salon (084 476 6855) with your appointment summary.
+        </p>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var selectedOption = 'Standard';
+      var modalEl = document.getElementById('bookingModal');
+      var serviceSelect = document.getElementById('bookingService');
+      var dateInput = document.getElementById('bookingDate');
+      var timeSelect = document.getElementById('bookingTime');
+      var nameInput = document.getElementById('clientName');
+      var errorBox = document.getElementById('formError');
+
+      function initDefaultDate() {
+        var now = new Date();
+        var yyyy = now.getFullYear();
+        var mm = String(now.getMonth() + 1).padStart(2, '0');
+        var dd = String(now.getDate()).padStart(2, '0');
+        var todayStr = yyyy + '-' + mm + '-' + dd;
+        dateInput.min = todayStr;
+        if (!dateInput.value) {
+          dateInput.value = todayStr;
+        }
+      }
+      initDefaultDate();
+
+      window.handleLogoError = function (imgEl) {
+        var step = parseInt(imgEl.getAttribute('data-step') || '0', 10);
+        if (step === 0) {
+          imgEl.setAttribute('data-step', '1');
+          imgEl.src = './logo.jpg';
+        } else if (step === 1) {
+          imgEl.setAttribute('data-step', '2');
+          imgEl.src = './logo.jpeg';
+        } else {
+          imgEl.style.display = 'none';
+          var emblem = document.getElementById('brandEmblemFallback');
+          if (emblem) {
+            emblem.classList.add('is-visible');
+          }
+        }
+      };
+
+      window.handleLookImageError = function (imgEl) {
+        var card = imgEl.closest('.look-card');
+        if (!card) return;
+        var activeAngle = card.getAttribute('data-active-angle') || 'front';
+        var filename = activeAngle === 'front'
+          ? card.getAttribute('data-front-src').replace('./', '')
+          : card.getAttribute('data-back-src').replace('./', '');
+        var angleTitle = activeAngle === 'front' ? 'Front View' : 'Back View';
+
+        imgEl.classList.add('is-hidden');
+        var fallback = card.querySelector('[data-role="look-fallback"]');
+        var label = card.querySelector('[data-role="fallback-label"]');
+        if (label) {
+          label.textContent = angleTitle + ' — Upload ' + filename;
+        }
+        if (fallback) {
+          fallback.classList.add('is-visible');
+        }
+      };
+
+      window.switchLookAngle = function (btnEl, angle) {
+        var card = btnEl.closest('.look-card');
+        if (!card) return;
+
+        card.setAttribute('data-active-angle', angle);
+
+        var buttons = card.querySelectorAll('.angle-btn');
+        for (var i = 0; i < buttons.length; i++) {
+          var isTarget = buttons[i].getAttribute('data-angle') === angle;
+          buttons[i].classList.toggle('is-active', isTarget);
+        }
+
+        var imgEl = card.querySelector('[data-role="look-img"]');
+        var fallback = card.querySelector('[data-role="look-fallback"]');
+        var nextSrc = angle === 'front'
+          ? card.getAttribute('data-front-src')
+          : card.getAttribute('data-back-src');
+        var styleTitle = card.querySelector('.look-title') ? card.querySelector('.look-title').textContent : 'Lookbook Style';
+        var angleTitle = angle === 'front' ? 'Front View' : 'Back View';
+
+        if (fallback) {
+          fallback.classList.remove('is-visible');
+        }
+        if (imgEl) {
+          imgEl.classList.remove('is-hidden');
+          imgEl.alt = styleTitle + ' — ' + angleTitle;
+          imgEl.src = nextSrc;
+        }
+      };
+
+      window.filterServices = function (category, tabEl) {
+        var tabs = document.querySelectorAll('.filter-tab');
+        for (var i = 0; i < tabs.length; i++) {
+          var active = tabs[i] === tabEl;
+          tabs[i].classList.toggle('is-active', active);
+          tabs[i].setAttribute('aria-selected', active ? 'true' : 'false');
+        }
+
+        var groups = document.querySelectorAll('.menu-group');
+        for (var j = 0; j < groups.length; j++) {
+          var groupCat = groups[j].getAttribute('data-category');
+          var show = category === 'all' || groupCat === category;
+          groups[j].classList.toggle('is-hidden', !show);
+        }
+      };
+
+      window.openBookingModal = function (preselectedService) {
+        if (preselectedService) {
+          for (var i = 0; i < serviceSelect.options.length; i++) {
+            if (serviceSelect.options[i].value === preselectedService) {
+              serviceSelect.selectedIndex = i;
+              break;
+            }
+          }
+        }
+        clearFormError();
+        updateBookingSummary();
+        modalEl.classList.add('is-open');
+        modalEl.setAttribute('aria-hidden', 'false');
+        document.body.style.overflow = 'hidden';
+
+        setTimeout(function () {
+          if (nameInput && !nameInput.value.trim()) {
+            nameInput.focus();
+          }
+        }, 120);
+      };
+
+      window.closeBookingModal = function () {
+        modalEl.classList.remove('is-open');
+        modalEl.setAttribute('aria-hidden', 'true');
+        document.body.style.overflow = '';
+      };
+
+      modalEl.addEventListener('click', function () {
+        closeBookingModal();
+      });
+
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && modalEl.classList.contains('is-open')) {
+          closeBookingModal();
+        }
+      });
+
+      window.selectOptionChip = function (chipEl) {
+        var chips = document.querySelectorAll('#optionGrid .option-chip');
+        for (var i = 0; i < chips.length; i++) {
+          chips[i].classList.remove('is-selected');
+        }
+        chipEl.classList.add('is-selected');
+        selectedOption = chipEl.getAttribute('data-option') || 'Standard';
+      };
+
+      window.updateBookingSummary = function () {
+        var selected = serviceSelect.options[serviceSelect.selectedIndex];
+        if (!selected) return;
+        var summaryService = document.getElementById('summaryServiceText');
+        var summaryPrice = document.getElementById('summaryPriceText');
+        if (summaryService) summaryService.textContent = selected.value;
+        if (summaryPrice) summaryPrice.textContent = selected.getAttribute('data-price') || '';
+      };
+
+      function showFormError(msg) {
+        errorBox.textContent = msg;
+        errorBox.classList.add('is-visible');
+      }
+
+      function clearFormError() {
+        errorBox.textContent = '';
+        errorBox.classList.remove('is-visible');
+      }
+
+      function formatFriendlyDate(isoDate) {
+        if (!isoDate) return '';
+        var parts = isoDate.split('-');
+        if (parts.length !== 3) return isoDate;
+        var d = new Date(Number(parts[0]), Number(parts[1]) - 1, Number(parts[2]));
+        return d.toLocaleDateString('en-ZA', {
+          weekday: 'short',
+          day: 'numeric',
+          month: 'short',
+          year: 'numeric'
+        });
+      }
+
+      window.submitWhatsAppBooking = function (event) {
+        event.preventDefault();
+        clearFormError();
+
+        var service = serviceSelect.value;
+        var selectedOptEl = serviceSelect.options[serviceSelect.selectedIndex];
+        var price = selectedOptEl ? (selectedOptEl.getAttribute('data-price') || '') : '';
+        var dateVal = dateInput.value;
+        var timeVal = timeSelect.value;
+        var clientName = nameInput.value.trim();
+
+        if (!dateVal) {
+          showFormError('Please select your preferred appointment date.');
+          dateInput.focus();
+          return;
+        }
+        if (!timeVal) {
+          showFormError('Please select your preferred appointment time.');
+          timeSelect.focus();
+          return;
+        }
+        if (!clientName) {
+          showFormError('Please enter your name so we can confirm your chair.');
+          nameInput.focus();
+          return;
+        }
+
+        var formattedDate = formatFriendlyDate(dateVal);
+        var message = [
+          'Hello Dazzle Hair Salon (Mthatha), I would like to book an appointment:',
+          '',
+          '*Client Name:* ' + clientName,
+          '*Service:* ' + service + (price ? ' (' + price + ')' : ''),
+          '*Length / Add-on:* ' + selectedOption,
+          '*Preferred Date:* ' + formattedDate,
+          '*Preferred Time:* ' + timeVal,
+          '',
+          'Thank you!'
+        ].join('\n');
+
+        var whatsappUrl = 'https://wa.me/27844766855?text=' + encodeURIComponent(message);
+
+        var anchor = document.createElement('a');
+        anchor.href = whatsappUrl;
+        anchor.target = '_blank';
+        anchor.rel = 'noopener noreferrer';
+        document.body.appendChild(anchor);
+        anchor.click();
+        document.body.removeChild(anchor);
+
+        closeBookingModal();
+      };
+    })();
+  </script>
+</body>
+</html>
